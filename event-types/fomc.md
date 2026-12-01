@@ -124,13 +124,14 @@ tags: []
 - 2022-05-04 [FOMC 2022年5月4日（利上げ）](../events/fomc/2022-05-04.md)
 - 2022-03-16 [FOMC 2022年3月16日（利上げ）](../events/fomc/2022-03-16.md)
 - 2022-01-26 [FOMC 2022年1月26日（据え置き）](../events/fomc/2022-01-26.md)
+- 2021-12-15 [FOMC 2021年12月15日（据え置き）](../events/fomc/2021-12-15.md)
 <!-- pup:end aggregates -->
 
 ## 傾向と記録
 
 <!-- llm:begin -->
 ### 傾向のまとめ
-- 全体では S&P 500 の1本目の平均は -0.14%[^1010]、上昇した割合は 43%[^1011] と発表直後はやや弱いが、20本目の平均は +1.19%[^1012]、上昇した割合は 66%[^1013] と上向く。
+- 全体では S&P 500 の1本目の平均は -0.14%[^1010]、上昇した割合は 43%[^1011] と発表直後はやや弱いが、20本目の平均は +1.10%[^1012]、上昇した割合は 65%[^1013] と上向く。
 - 据え置きのときの S&P 500 は、1本目の平均が +0.09%[^26112901]、5本目の平均が +0.33%[^26112902]、20本目の平均が +1.69%[^26112903]（上昇した割合 72%[^26112904]）と、時間がたつほど上向く。同じ据え置きのとき、日経平均の20本目の平均は +0.81%[^26112905]、VIX の20本目の平均は -0.33pt[^26112906] だった。
 - 据え置きのときの米10年金利は5本目の平均が -2.8bp[^1019]、上昇した割合が 37%[^1020] と低下に偏る。日経平均は1本目の平均が -0.24%[^1021]、上昇した割合が 46%[^1022] と弱めに出やすい。
 - 直前の VIX が 15 未満のとき（27件[^1035]）は、VIX の5本目の平均が +1.22pt[^1023]、20本目の平均が +1.37pt[^1024]（上昇した割合 63%[^1025]）と上向きに偏り、S&P 500 の5本目の平均は -0.36%[^1026] と弱い。
@@ -256,6 +257,9 @@ tags: []
 #### 2022-01-26 [FOMC 2022年1月26日（据え置き）](../events/fomc/2022-01-26.md)
 - 政策金利を 0.00〜0.25%[^2201260001] に据え置いた。1本目は S&P 500 -0.15%[^2201260002]、日経平均 -3.11%[^2201260003]、米10年金利 +6.5bp[^2201260004]。5本目は S&P 500 +4.36%[^2201260005]。20本目は S&P 500 -3.01%[^2201260006]、米10年金利 +19.4bp[^2201260007]。
 
+#### 2021-12-15 [FOMC 2021年12月15日（据え置き）](../events/fomc/2021-12-15.md)
+- 政策金利を 0.00〜0.25%[^21121501] に据え置いた。1本目は S&P 500 +1.63%[^21121502]、日経平均 +2.13%[^21121503]、VIX -2.60pt[^21121504]。20本目は S&P 500 +1.99%[^21121505]、日経平均 -0.44%[^21121506]、米10年金利 +28.7bp[^21121507]。
+
 [^2203160001]: fact:fomc-2022-03-16/change_bp +25bp
 [^2203160002]: fact:fomc-2022-03-16/target_range 0.25〜0.50%
 [^2201260001]: fact:fomc-2022-01-26/target_range 0.00〜0.25%
@@ -296,21 +300,21 @@ tags: []
 [^23]: fact:fomc-2026-06-17/spx.r1 -1.21%
 [^24]: fact:fomc-2026-06-17/n225.r1 +1.65%
 [^25]: fact:fomc-2026-06-17/vix.r1 +2.03pt
-[^26]: fact:type-fomc/fomc.decision_hold.spx.r20.mean +1.84%
-[^27]: fact:type-fomc/fomc.decision_hold.spx.r20.up_share 73%
+[^26]: fact:type-fomc/fomc.decision_hold.spx.r20.mean +1.69%
+[^27]: fact:type-fomc/fomc.decision_hold.spx.r20.up_share 72%
 [^28]: fact:type-fomc/fomc.decision_hold.us10y.r5.mean -2.8bp
 [^29]: fact:fomc-2026-04-29/target_range 3.50〜3.75%
 [^30]: fact:fomc-2026-04-29/spx.r1 -0.04%
 [^31]: fact:fomc-2026-04-29/n225.r1 -1.06%
 [^32]: fact:fomc-2026-04-29/us10y.r1 +6.4bp
-[^33]: fact:type-fomc/fomc.decision_hold.n225.r1.mean -0.26%
-[^34]: fact:type-fomc/fomc.decision_hold.n225.r1.up_share 45%
+[^33]: fact:type-fomc/fomc.decision_hold.n225.r1.mean -0.24%
+[^34]: fact:type-fomc/fomc.decision_hold.n225.r1.up_share 46%
 [^35]: fact:fomc-2026-03-18/target_range 3.50〜3.75%
 [^36]: fact:fomc-2026-03-18/spx.r1 -1.36%
 [^37]: fact:fomc-2026-03-18/n225.r1 -3.38%
 [^38]: fact:fomc-2026-03-18/vix.r1 +2.72pt
-[^39]: fact:type-fomc/fomc.decision_hold.vix.r20.mean -0.50pt
-[^40]: fact:type-fomc/fomc.decision_hold.vix.r20.up_share 41%
+[^39]: fact:type-fomc/fomc.decision_hold.vix.r20.mean -0.33pt
+[^40]: fact:type-fomc/fomc.decision_hold.vix.r20.up_share 42%
 [^41]: fact:type-fomc/fomc.decision_hold.spx.r1.mean +0.09%
 [^42]: fact:fomc-2026-01-28/target_range 3.50〜3.75%
 [^43]: fact:fomc-2026-01-28/spx.r1 -0.01%
@@ -368,8 +372,8 @@ tags: []
 [^95]: fact:fomc-2025-05-07/vix.r1 -1.21pt
 [^96]: fact:fomc-2025-05-07/spx.r20 +6.49%
 [^97]: fact:fomc-2025-05-07/n225.r20 +2.63%
-[^98]: fact:type-fomc/fomc.vix_mid.spx.r20.mean +1.84%
-[^99]: fact:type-fomc/fomc.vix_mid.spx.r20.up_share 74%
+[^98]: fact:type-fomc/fomc.vix_mid.spx.r20.mean +1.65%
+[^99]: fact:type-fomc/fomc.vix_mid.spx.r20.up_share 72%
 [^100]: fact:fomc-2025-03-19/target_range 4.25〜4.50%
 [^101]: fact:fomc-2025-03-19/spx.r1 +1.08%
 [^102]: fact:fomc-2025-03-19/n225.r1 -0.20%
@@ -438,13 +442,13 @@ tags: []
 [^1009]: fact:fomc-2026-10-28/vix.r5 +3.31pt
 [^1010]: fact:type-fomc/fomc.all.spx.r1.mean -0.14%
 [^1011]: fact:type-fomc/fomc.all.spx.r1.up_share 43%
-[^1012]: fact:type-fomc/fomc.all.spx.r20.mean +1.19%
-[^1013]: fact:type-fomc/fomc.all.spx.r20.up_share 66%
+[^1012]: fact:type-fomc/fomc.all.spx.r20.mean +1.10%
+[^1013]: fact:type-fomc/fomc.all.spx.r20.up_share 65%
 [^1014]: fact:type-fomc/fomc.decision_hold.spx.r1.n 57件
 [^1015]: fact:type-fomc/fomc.decision_hold.spx.r1.mean +0.09%
 [^1016]: fact:type-fomc/fomc.decision_hold.spx.r5.mean +0.33%
-[^1017]: fact:type-fomc/fomc.decision_hold.spx.r20.mean +1.84%
-[^1018]: fact:type-fomc/fomc.decision_hold.spx.r20.up_share 73%
+[^1017]: fact:type-fomc/fomc.decision_hold.spx.r20.mean +1.69%
+[^1018]: fact:type-fomc/fomc.decision_hold.spx.r20.up_share 72%
 [^1019]: fact:type-fomc/fomc.decision_hold.us10y.r5.mean -2.8bp
 [^1020]: fact:type-fomc/fomc.decision_hold.us10y.r5.up_share 37%
 [^1021]: fact:type-fomc/fomc.decision_hold.n225.r1.mean -0.24%
@@ -600,4 +604,11 @@ tags: []
 [^26112907]: fact:fomc-2026-10-28/spx.r20 -6.75%
 [^26112908]: fact:fomc-2026-10-28/n225.r20 -8.20%
 [^26112909]: fact:fomc-2026-10-28/vix.r20 +8.84pt
+[^21121501]: fact:fomc-2021-12-15/target_range 0.00〜0.25%
+[^21121502]: fact:fomc-2021-12-15/spx.r1 +1.63%
+[^21121503]: fact:fomc-2021-12-15/n225.r1 +2.13%
+[^21121504]: fact:fomc-2021-12-15/vix.r1 -2.60pt
+[^21121505]: fact:fomc-2021-12-15/spx.r20 +1.99%
+[^21121506]: fact:fomc-2021-12-15/n225.r20 -0.44%
+[^21121507]: fact:fomc-2021-12-15/us10y.r20 +28.7bp
 <!-- llm:end -->
