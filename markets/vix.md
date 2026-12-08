@@ -67,7 +67,7 @@ tags: []
 - 2026-11-20 [日本CPI](../events/jpcpi/2026-11-20.md): 1本目 +7.45pt[^26112001]、5本目 -1.64pt[^26112002]
 - 2026-11-17 [米小売売上高](../events/retail/2026-11-17.md): 1本目 +2.55pt[^886201]、5本目 +3.71pt[^886202]
 - 2026-11-13 [米PPI](../events/ppi/2026-11-13.md): 1本目 +0.60pt[^26111301]、5本目 +9.74pt[^26111302]
-- 2026-11-06 [米雇用統計](../events/nfp/2026-11-06.md): 1本目 -2.54pt[^99900001]、5本目 -9.48pt[^99900002]
+- 2026-11-06 [米雇用統計](../events/nfp/2026-11-06.md): 1本目 -2.54pt[^99900001]、5本目 -9.48pt[^99900002]、20本目 -9.72pt[^q2611vix20]
 - 2026-11-05 [BoE（利上げ）](../events/boe/2026-11-05.md): 1本目 +11.57pt[^9950001]、5本目 +0.88pt[^9950002]、20本目 +1.77pt[^9950003]
 - 2026-11-04 [米雇用統計](../events/nfp/2026-11-04.md): 1本目 -4.22pt[^9500201]、5本目 -1.37pt[^9500202]、20本目 -1.57pt[^9500203]
 - 2026-11-03 [米JOLTS](../events/jolts/2026-11-03.md): 1本目 -0.32pt[^800001]、5本目 -1.23pt[^800002]、20本目 +0.81pt[^26110301]
@@ -747,6 +747,35 @@ tags: []
 - 2021-05-13 [米PPI](../events/ppi/2021-05-13.md): 1本目 -4.46pt[^mkp2105vix1]、5本目 -5.41pt[^mkp2105vix2]、20本目 -11.49pt[^mkp2105vix3]
 - 2021-05-12 [米CPI](../events/cpi/2021-05-12.md): 1本目 +5.75pt[^mkc2105vix1]、5本目 -0.50pt[^mkc2105vix2]、20本目 -3.95pt[^mkc2105vix3]
 - 2021-05-11 [米JOLTS](../events/jolts/2021-05-11.md): 1本目 +2.18pt[^mkj2105vix1]、5本目 +0.06pt[^mkj2105vix2]、20本目 -2.59pt[^mkj2105vix3]
+- 2021-05-07 [米雇用統計](../events/nfp/2021-05-07.md): 1本目 -1.70pt[^q2105nvix1]、5本目 +4.74pt[^q2105nvix2]、20本目 -1.97pt[^q2105nvix3]
+- 2021-05-06 [BoE（据え置き）](../events/boe/2021-05-06.md): 1本目 -0.76pt[^q2105bvix1]、5本目 +8.44pt[^q2105bvix2]、20本目 -1.11pt[^q2105bvix3]
+- 2021-04-30 [米PCE物価](../events/pce/2021-04-30.md): 1本目 +1.00pt[^a2104pcvix1]、5本目 +0.78pt[^a2104pcvix2]、20本目 -0.87pt[^a2104pcvix3]
+- 2021-04-29 [米GDP速報](../events/gdp/2021-04-29.md): 1本目 +0.33pt[^a2104gdvix1]、5本目 +1.87pt[^a2104gdvix2]、20本目 +0.08pt[^a2104gdvix3]
+- 2021-04-28 [FOMC（据え置き）](../events/fomc/2021-04-28.md): 1本目 -0.28pt[^a2104fovix1]、5本目 +1.92pt[^a2104fovix2]、20本目 +1.28pt[^a2104fovix3]
+- 2021-04-27 [日銀会合](../events/boj/2021-04-27.md): 1本目 -0.08pt[^w2104bjvix1]、5本目 +0.67pt[^w2104bjvix2]、20本目 +0.76pt[^w2104bjvix3]
+- 2021-04-23 [日本CPI](../events/jpcpi/2021-04-23.md): 1本目 -1.38pt[^w2104jpvix1]、5本目 -1.10pt[^w2104jpvix2]、20本目 +1.96pt[^w2104jpvix3]
+- 2021-04-22 [ECB（据え置き）](../events/ecb/2021-04-22.md): 1本目 +1.21pt[^w2104ecvix1]、5本目 -0.22pt[^w2104ecvix2]、20本目 +4.68pt[^w2104ecvix3]
+- 2021-04-15 [米小売売上高](../events/retail/2021-04-15.md): 1本目 -0.42pt[^w4rtvix1]、5本目 +0.51pt[^w4rtvix2]、20本目 +10.60pt[^w4rtvix3]
+- 2021-04-13 [米CPI](../events/cpi/2021-04-13.md): 1本目 -0.26pt[^w4cpvix1]、5本目 +0.38pt[^w4cpvix2]、20本目 +2.75pt[^w4cpvix3]
+- 2021-04-09 [米PPI](../events/ppi/2021-04-09.md): 1本目 -0.26pt[^w4ppvix1]、5本目 -0.38pt[^w4ppvix2]、20本目 +1.44pt[^w4ppvix3]
+[^w2104bjvix1]: fact:boj-2021-04-27/vix.r1 -0.08pt
+[^w2104bjvix2]: fact:boj-2021-04-27/vix.r5 +0.67pt
+[^w2104bjvix3]: fact:boj-2021-04-27/vix.r20 +0.76pt
+[^w2104jpvix1]: fact:jpcpi-2021-04-23/vix.r1 -1.38pt
+[^w2104jpvix2]: fact:jpcpi-2021-04-23/vix.r5 -1.10pt
+[^w2104jpvix3]: fact:jpcpi-2021-04-23/vix.r20 +1.96pt
+[^w2104ecvix1]: fact:ecb-2021-04-22/vix.r1 +1.21pt
+[^w2104ecvix2]: fact:ecb-2021-04-22/vix.r5 -0.22pt
+[^w2104ecvix3]: fact:ecb-2021-04-22/vix.r20 +4.68pt
+[^a2104pcvix1]: fact:pce-2021-04-30/vix.r1 +1.00pt
+[^a2104pcvix2]: fact:pce-2021-04-30/vix.r5 +0.78pt
+[^a2104pcvix3]: fact:pce-2021-04-30/vix.r20 -0.87pt
+[^a2104gdvix1]: fact:gdp-2021-04-29/vix.r1 +0.33pt
+[^a2104gdvix2]: fact:gdp-2021-04-29/vix.r5 +1.87pt
+[^a2104gdvix3]: fact:gdp-2021-04-29/vix.r20 +0.08pt
+[^a2104fovix1]: fact:fomc-2021-04-28/vix.r1 -0.28pt
+[^a2104fovix2]: fact:fomc-2021-04-28/vix.r5 +1.92pt
+[^a2104fovix3]: fact:fomc-2021-04-28/vix.r20 +1.28pt
 [^mkp2105vix1]: fact:ppi-2021-05-13/vix.r1 -4.46pt
 [^mkp2105vix2]: fact:ppi-2021-05-13/vix.r5 -5.41pt
 [^mkp2105vix3]: fact:ppi-2021-05-13/vix.r20 -11.49pt
@@ -2166,6 +2195,13 @@ tags: []
 [^9877023]: fact:jpcpi-2023-07-21/vix.r20 +3.90pt
 [^99900001]: fact:nfp-2026-11-06/vix.r1 -2.54pt
 [^99900002]: fact:nfp-2026-11-06/vix.r5 -9.48pt
+[^q2611vix20]: fact:nfp-2026-11-06/vix.r20 -9.72pt
+[^q2105nvix1]: fact:nfp-2021-05-07/vix.r1 -1.70pt
+[^q2105nvix2]: fact:nfp-2021-05-07/vix.r5 +4.74pt
+[^q2105nvix3]: fact:nfp-2021-05-07/vix.r20 -1.97pt
+[^q2105bvix1]: fact:boe-2021-05-06/vix.r1 -0.76pt
+[^q2105bvix2]: fact:boe-2021-05-06/vix.r5 +8.44pt
+[^q2105bvix3]: fact:boe-2021-05-06/vix.r20 -1.11pt
 [^99900011]: fact:retail-2026-10-15/vix.r20 +0.62pt
 [^99900021]: fact:ppi-2026-10-15/vix.r20 +0.62pt
 [^77180101]: fact:retail-2023-07-18/vix.r1 -0.18pt
@@ -2754,4 +2790,13 @@ tags: []
 [^zn2106vix1]: fact:nfp-2021-06-04/vix.r1 -1.62pt
 [^zn2106vix2]: fact:nfp-2021-06-04/vix.r5 -1.94pt
 [^zn2106vix3]: fact:nfp-2021-06-04/vix.r20 -2.56pt
+[^w4rtvix1]: fact:retail-2021-04-15/vix.r1 -0.42pt
+[^w4rtvix2]: fact:retail-2021-04-15/vix.r5 +0.51pt
+[^w4rtvix3]: fact:retail-2021-04-15/vix.r20 +10.60pt
+[^w4cpvix1]: fact:cpi-2021-04-13/vix.r1 -0.26pt
+[^w4cpvix2]: fact:cpi-2021-04-13/vix.r5 +0.38pt
+[^w4cpvix3]: fact:cpi-2021-04-13/vix.r20 +2.75pt
+[^w4ppvix1]: fact:ppi-2021-04-09/vix.r1 -0.26pt
+[^w4ppvix2]: fact:ppi-2021-04-09/vix.r5 -0.38pt
+[^w4ppvix3]: fact:ppi-2021-04-09/vix.r20 +1.44pt
 <!-- llm:end -->
