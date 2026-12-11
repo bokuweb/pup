@@ -155,6 +155,7 @@ tags: []
 - 2021-04-23 [日本CPI 2021年3月分](../events/jpcpi/2021-04-23.md)
 - 2021-03-19 [日本CPI 2021年2月分](../events/jpcpi/2021-03-19.md)
 - 2021-02-19 [日本CPI 2021年1月分](../events/jpcpi/2021-02-19.md)
+- 2021-01-22 [日本CPI 2020年12月分](../events/jpcpi/2021-01-22.md)
 <!-- pup:end aggregates -->
 
 ## 傾向と記録
@@ -166,6 +167,7 @@ tags: []
 - コア前年比が前月と同じときは、日経平均の1本目の平均が +0.13%[^jp2111t10]、20本目の平均が +0.81%[^jp2111t11] と全体よりやや小さい。S&P 500 の20本目の平均は -0.11%[^jp2111t12]（上昇した割合 50%[^jp2111t13]）と上向きの傾向が見られない。
 - 同じ局面で VIX の5本目の平均は +1.05pt[^jp2111t14]、米10年金利の5本目の平均は -1.7bp[^jp2111t15] だった。
 - 直前の VIX が 15〜25 のときは、日経平均の20本目の平均が +1.08%[^jp2111t16]、S&P 500 の20本目の平均が +0.43%[^jp2111t17]、VIX の20本目の平均が +1.01pt[^jp2111t18] だった。
+- コア前年比が前月から低下したときは、日経平均の1本目の平均が -0.14%[^ty2101jb1]（上昇した割合 46%[^ty2101jb2]）、20本目の平均が +3.81%[^ty2101jb3]（上昇した割合 76%[^ty2101jb4]）で、直後は弱く時間がたつと上向く。S&P 500 の20本目の平均は +2.50%[^ty2101jb5]（上昇した割合 80%[^ty2101jb6]）、VIX の20本目の平均は -1.65pt[^ty2101jb7] だった。
 
 ### 記録
 #### 2026-11-20 [日本CPI 2026年10月分](../events/jpcpi/2026-11-20.md)
@@ -377,6 +379,9 @@ tags: []
 
 #### 2021-02-19 [日本CPI 2021年1月分](../events/jpcpi/2021-02-19.md)
 - コアは -0.6%[^t2102j01] で前月の -1.0%[^t2102j02] から +0.4pt[^t2102j03]。1本目は日経平均 -0.72%[^t2102j04]、S&P 500 -0.19%[^t2102j05]、米10年金利 +5.8bp[^t2102j06]。5本目は日経平均が -4.20%[^t2102j07]、S&P 500 が -2.16%[^t2102j08]。20本目は日経平均が -1.47%[^t2102j09]、S&P 500 が +0.04%[^t2102j10]、米10年金利が +44.3bp[^t2102j11]。
+
+#### 2021-01-22 [日本CPI 2020年12月分](../events/jpcpi/2021-01-22.md)
+- コアは -1.0%[^ty2101je1] で前月の -0.9%[^ty2101je2] から -0.1pt[^ty2101je3]。1本目は日経平均 -0.44%[^ty2101je4]、S&P 500 -0.30%[^ty2101je5]、米10年金利 -1.8bp[^ty2101je6]。5本目は日経平均が -1.95%[^ty2101je7]、S&P 500 が -1.70%[^ty2101je8]。20本目は日経平均が +4.39%[^ty2101je9]、S&P 500 が +1.39%[^ty2101je10]、米10年金利が +23.6bp[^ty2101je11]。
 
 [^jp2103a01]: fact:jpcpi-2021-03-19/core_yoy -0.4%
 [^jp2103a02]: fact:jpcpi-2021-03-19/core_yoy_prev -0.6%
@@ -1121,4 +1126,22 @@ tags: []
 [^t2102j09]: fact:jpcpi-2021-02-19/n225.r20 -1.47%
 [^t2102j10]: fact:jpcpi-2021-02-19/spx.r20 +0.04%
 [^t2102j11]: fact:jpcpi-2021-02-19/us10y.r20 +44.3bp
+[^ty2101jb1]: fact:type-jpcpi/jpcpi.core_down.n225.r1.mean -0.14%
+[^ty2101jb2]: fact:type-jpcpi/jpcpi.core_down.n225.r1.up_share 46%
+[^ty2101jb3]: fact:type-jpcpi/jpcpi.core_down.n225.r20.mean +3.81%
+[^ty2101jb4]: fact:type-jpcpi/jpcpi.core_down.n225.r20.up_share 76%
+[^ty2101jb5]: fact:type-jpcpi/jpcpi.core_down.spx.r20.mean +2.50%
+[^ty2101jb6]: fact:type-jpcpi/jpcpi.core_down.spx.r20.up_share 80%
+[^ty2101jb7]: fact:type-jpcpi/jpcpi.core_down.vix.r20.mean -1.65pt
+[^ty2101je1]: fact:jpcpi-2021-01-22/core_yoy -1.0%
+[^ty2101je2]: fact:jpcpi-2021-01-22/core_yoy_prev -0.9%
+[^ty2101je3]: fact:jpcpi-2021-01-22/core_yoy_change -0.1pt
+[^ty2101je4]: fact:jpcpi-2021-01-22/n225.r1 -0.44%
+[^ty2101je5]: fact:jpcpi-2021-01-22/spx.r1 -0.30%
+[^ty2101je6]: fact:jpcpi-2021-01-22/us10y.r1 -1.8bp
+[^ty2101je7]: fact:jpcpi-2021-01-22/n225.r5 -1.95%
+[^ty2101je8]: fact:jpcpi-2021-01-22/spx.r5 -1.70%
+[^ty2101je9]: fact:jpcpi-2021-01-22/n225.r20 +4.39%
+[^ty2101je10]: fact:jpcpi-2021-01-22/spx.r20 +1.39%
+[^ty2101je11]: fact:jpcpi-2021-01-22/us10y.r20 +23.6bp
 <!-- llm:end -->
