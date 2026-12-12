@@ -132,17 +132,18 @@ tags: []
 - 2021-04-22 [ECB 理事会 2021年4月22日（据え置き）](../events/ecb/2021-04-22.md)
 - 2021-03-11 [ECB 理事会 2021年3月11日（据え置き）](../events/ecb/2021-03-11.md)
 - 2021-01-21 [ECB 理事会 2021年1月21日（据え置き）](../events/ecb/2021-01-21.md)
+- 2020-12-10 [ECB 理事会 2020年12月10日（据え置き）](../events/ecb/2020-12-10.md)
 <!-- pup:end aggregates -->
 
 ## 傾向と記録
 
 <!-- llm:begin -->
 ### 傾向のまとめ
-- S&P 500 は ECB 後の1本目の平均が -0.14%[^2203100001]、上昇した割合は 52%[^2203100002] と小さな動きで、20本目の平均は +1.20%[^2203100003]、上昇した割合は 64%[^2203100004] と時間とともに上方向に偏る。
-- 据え置きのときは S&P 500 の1本目の平均が -0.22%[^2203100005]、20本目の平均が +1.03%[^2203100006]、上昇した割合が 65%[^2203100007] だった。米10年金利は20本目の平均が +0.8bp[^2203100008]、上昇した割合が 49%[^2203100009] と方向の偏りが小さい。
-- 直前の VIX が 25 超のときは S&P 500 の1本目の平均が -0.67%[^2203100010]、上昇した割合が 38%[^2203100011] と弱いが、20本目の平均は +4.41%[^2203100012]、上昇した割合は 85%[^2203100013] と大きく上向く。
-- 同じ局面で日経平均の20本目の平均は +4.85%[^2203100014]、VIX の20本目の平均は -7.19pt[^2203100015]、上昇した割合は 8%[^2203100016] で、発表から20本目にかけて VIX が低下しやすい。
-- 同じ局面でドル円の1本目の平均は -0.30%[^2203100017]、上昇した割合は 31%[^2203100018] で、発表直後は円高側に傾きやすい。
+- S&P 500 は ECB 後の1本目の平均が -0.14%[^t4ec01]、上昇した割合は 52%[^t4ec02] と小さな動きで、20本目の平均は +1.20%[^t4ec03]、上昇した割合は 64%[^t4ec04] と時間とともに上方向に偏る。
+- 据え置きのときは S&P 500 の1本目の平均が -0.22%[^t4ec05]、20本目の平均が +1.03%[^t4ec06]、上昇した割合が 65%[^t4ec07] だった。米10年金利は20本目の平均が +0.8bp[^t4ec08]、上昇した割合が 49%[^t4ec09] と方向の偏りが小さい。
+- 直前の VIX が 15〜25 のときは S&P 500 の1本目の平均が -0.14%[^t4ec10]（上昇した割合 51%[^t4ec11]）、20本目の平均が +0.93%[^t4ec12]（上昇した割合 63%[^t4ec13]）、米10年金利の20本目の平均が +4.0bp[^t4ec14] だった。
+- 米10年金利の全体の5本目の平均は +3.3bp[^t4ec15]、上昇した割合は 60%[^t4ec16] で、1本目より上向きに寄る。ドル円は5本目の平均が +0.18%[^t4ec17]、上昇した割合が 60%[^t4ec18] だった。
+- 日経平均の20本目の平均は +0.81%[^t4ec19]、VIX の20本目の平均は -0.52pt[^t4ec20]、上昇した割合は 47%[^t4ec21] で、方向の偏りは小さい。
 
 ### 記録
 #### 2026-10-29 [ECB 理事会 2026年10月29日（据え置き）](../events/ecb/2026-10-29.md)
@@ -285,6 +286,9 @@ tags: []
 
 #### 2021-01-21 [ECB 理事会 2021年1月21日（据え置き）](../events/ecb/2021-01-21.md)
 - 預金ファシリティ金利を据え置き、-0.50%[^ec210121a] とした。1本目は S&P 500 が +0.03%[^ec210121b]、Euro Stoxx 50 が -0.16%[^ec210121c]、米10年金利が +1.9bp[^ec210121d]。5本目は S&P 500 が -2.62%[^ec210121h]、VIX が +15.63pt[^ec210121i]。20本目は S&P 500 が +1.61%[^ec210121e]、Euro Stoxx 50 が +2.09%[^ec210121f]、米10年金利が +19.7bp[^ec210121g]。
+
+#### 2020-12-10 [ECB 理事会 2020年12月10日（据え置き）](../events/ecb/2020-12-10.md)
+- 預金ファシリティ金利を据え置き、-0.50%[^r4ec01] とした。1本目は S&P 500 が -0.13%[^r4ec02]、Euro Stoxx 50 が -0.19%[^r4ec03]、米10年金利が -3.3bp[^r4ec04]。5本目は S&P 500 が +0.77%[^r4ec05]、VIX が +0.23pt[^r4ec06]。20本目は S&P 500 が +4.13%[^r4ec07]、Euro Stoxx 50 が +2.36%[^r4ec08]、米10年金利が +16.4bp[^r4ec09]。
 
 [^ec210121a]: fact:ecb-2021-01-21/deposit_rate -0.50%
 [^ec210121b]: fact:ecb-2021-01-21/spx.r1 +0.03%
@@ -733,4 +737,34 @@ tags: []
 [^ec210610e]: fact:ecb-2021-06-10/spx.r20 +2.40%
 [^ec210610f]: fact:ecb-2021-06-10/sx5e.r20 -0.45%
 [^ec210610g]: fact:ecb-2021-06-10/us10y.r20 -20.1bp
+[^t4ec01]: fact:type-ecb/ecb.all.spx.r1.mean -0.14%
+[^t4ec02]: fact:type-ecb/ecb.all.spx.r1.up_share 52%
+[^t4ec03]: fact:type-ecb/ecb.all.spx.r20.mean +1.20%
+[^t4ec04]: fact:type-ecb/ecb.all.spx.r20.up_share 64%
+[^t4ec05]: fact:type-ecb/ecb.decision_hold.spx.r1.mean -0.22%
+[^t4ec06]: fact:type-ecb/ecb.decision_hold.spx.r20.mean +1.03%
+[^t4ec07]: fact:type-ecb/ecb.decision_hold.spx.r20.up_share 65%
+[^t4ec08]: fact:type-ecb/ecb.decision_hold.us10y.r20.mean +0.8bp
+[^t4ec09]: fact:type-ecb/ecb.decision_hold.us10y.r20.up_share 49%
+[^t4ec10]: fact:type-ecb/ecb.vix_mid.spx.r1.mean -0.14%
+[^t4ec11]: fact:type-ecb/ecb.vix_mid.spx.r1.up_share 51%
+[^t4ec12]: fact:type-ecb/ecb.vix_mid.spx.r20.mean +0.93%
+[^t4ec13]: fact:type-ecb/ecb.vix_mid.spx.r20.up_share 63%
+[^t4ec14]: fact:type-ecb/ecb.vix_mid.us10y.r20.mean +4.0bp
+[^t4ec15]: fact:type-ecb/ecb.all.us10y.r5.mean +3.3bp
+[^t4ec16]: fact:type-ecb/ecb.all.us10y.r5.up_share 60%
+[^t4ec17]: fact:type-ecb/ecb.all.usdjpy.r5.mean +0.18%
+[^t4ec18]: fact:type-ecb/ecb.all.usdjpy.r5.up_share 60%
+[^t4ec19]: fact:type-ecb/ecb.all.n225.r20.mean +0.81%
+[^t4ec20]: fact:type-ecb/ecb.all.vix.r20.mean -0.52pt
+[^t4ec21]: fact:type-ecb/ecb.all.vix.r20.up_share 47%
+[^r4ec01]: fact:ecb-2020-12-10/deposit_rate -0.50%
+[^r4ec02]: fact:ecb-2020-12-10/spx.r1 -0.13%
+[^r4ec03]: fact:ecb-2020-12-10/sx5e.r1 -0.19%
+[^r4ec04]: fact:ecb-2020-12-10/us10y.r1 -3.3bp
+[^r4ec05]: fact:ecb-2020-12-10/spx.r5 +0.77%
+[^r4ec06]: fact:ecb-2020-12-10/vix.r5 +0.23pt
+[^r4ec07]: fact:ecb-2020-12-10/spx.r20 +4.13%
+[^r4ec08]: fact:ecb-2020-12-10/sx5e.r20 +2.36%
+[^r4ec09]: fact:ecb-2020-12-10/us10y.r20 +16.4bp
 <!-- llm:end -->
