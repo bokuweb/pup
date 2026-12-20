@@ -887,6 +887,45 @@ tags: []
 - 2020-04-15 [米小売売上高](../events/retail/2020-04-15.md): 1本目 -11.4bp[^a415u1]、5本目 -18.1bp[^a415u2]、20本目 -7.4bp[^a415u3]
 - 2020-04-10 [米CPI](../events/cpi/2020-04-10.md): 1本目 +2.0bp[^a410u1]、5本目 -7.5bp[^a410u2]、20本目 -4.7bp[^a410u3]
 - 2020-04-09 [米PPI](../events/ppi/2020-04-09.md): 1本目 -3.5bp[^a409u1]、5本目 -15.5bp[^a409u2]、20本目 -13.3bp[^a409u3]
+- 2020-04-07 [米JOLTS](../events/jolts/2020-04-07.md): 1本目 +6.0bp[^z04ju1]、5本目 +7.6bp[^z04ju2]、20本目 -1.9bp[^z04ju3]
+- 2020-04-03 [米雇用統計](../events/nfp/2020-04-03.md): 1本目 -4.0bp[^z04nu1]、5本目 +10.2bp[^z04nu2]、20本目 +1.5bp[^z04nu3]
+- 2020-04-01 [日銀短観](../events/tankan/2020-04-01.md): 1本目 -6.3bp[^z04tu1]、5本目 +3.8bp[^z04tu2]、20本目 -7.1bp[^z04tu3]
+- 2020-03-27 [米PCE物価](../events/pce/2020-03-27.md): 1本目 -6.2bp[^q0327pu1]、5本目 -18.4bp[^q0327pu2]、20本目 -21.5bp[^q0327pu3]
+- 2020-03-26 [BoE（据え置き）](../events/boe/2020-03-26.md): 1本目 -4.7bp[^q0326bu1]、5本目 -22.3bp[^q0326bu2]、20本目 -24.5bp[^q0326bu3]
+- 2020-03-19 [BoE（利下げ）](../events/boe/2020-03-19.md): 1本目 -14.7bp[^q0319bu1]、5本目 -40.8bp[^q0319bu2]、20本目 -65.7bp[^q0319bu3]
+- 2020-03-19 [日本CPI](../events/jpcpi/2020-03-19.md): 1本目 -14.7bp[^r0319ju1]、5本目 -40.8bp[^r0319ju2]、20本目 -65.7bp[^r0319ju3]
+- 2020-03-17 [米JOLTS](../events/jolts/2020-03-17.md): 1本目 +26.9bp[^r0317lu1]、5本目 +3.6bp[^r0317lu2]、20本目 +2.4bp[^r0317lu3]
+- 2020-03-17 [米小売売上高](../events/retail/2020-03-17.md): 1本目 +26.9bp[^r0317ru1]、5本目 +3.6bp[^r0317ru2]、20本目 +2.4bp[^r0317ru3]
+- 2020-03-16 [日銀会合](../events/boj/2020-03-16.md): 1本目 -22.3bp[^zq0316bu1]、5本目 -1.3bp[^zq0316bu2]、20本目 -20.2bp[^zq0316bu3]
+- 2020-03-15 [FOMC（利下げ）](../events/fomc/2020-03-15.md): 1本目 -22.3bp[^zq0315fu1]、5本目 -1.3bp[^zq0315fu2]、20本目 -20.2bp[^zq0315fu3]
+- 2020-03-12 [ECB（据え置き）](../events/ecb/2020-03-12.md): 1本目 +2.9bp[^zq0312eu1]、5本目 +44.6bp[^zq0312eu2]、20本目 -5.6bp[^zq0312eu3]
+[^zq0316bu1]: fact:boj-2020-03-16/us10y.r1 -22.3bp
+[^zq0316bu2]: fact:boj-2020-03-16/us10y.r5 -1.3bp
+[^zq0316bu3]: fact:boj-2020-03-16/us10y.r20 -20.2bp
+[^zq0315fu1]: fact:fomc-2020-03-15/us10y.r1 -22.3bp
+[^zq0315fu2]: fact:fomc-2020-03-15/us10y.r5 -1.3bp
+[^zq0315fu3]: fact:fomc-2020-03-15/us10y.r20 -20.2bp
+[^zq0312eu1]: fact:ecb-2020-03-12/us10y.r1 +2.9bp
+[^zq0312eu2]: fact:ecb-2020-03-12/us10y.r5 +44.6bp
+[^zq0312eu3]: fact:ecb-2020-03-12/us10y.r20 -5.6bp
+[^r0319ju1]: fact:jpcpi-2020-03-19/us10y.r1 -14.7bp
+[^r0319ju2]: fact:jpcpi-2020-03-19/us10y.r5 -40.8bp
+[^r0319ju3]: fact:jpcpi-2020-03-19/us10y.r20 -65.7bp
+[^r0317lu1]: fact:jolts-2020-03-17/us10y.r1 +26.9bp
+[^r0317lu2]: fact:jolts-2020-03-17/us10y.r5 +3.6bp
+[^r0317lu3]: fact:jolts-2020-03-17/us10y.r20 +2.4bp
+[^r0317ru1]: fact:retail-2020-03-17/us10y.r1 +26.9bp
+[^r0317ru2]: fact:retail-2020-03-17/us10y.r5 +3.6bp
+[^r0317ru3]: fact:retail-2020-03-17/us10y.r20 +2.4bp
+[^z04ju1]: fact:jolts-2020-04-07/us10y.r1 +6.0bp
+[^z04ju2]: fact:jolts-2020-04-07/us10y.r5 +7.6bp
+[^z04ju3]: fact:jolts-2020-04-07/us10y.r20 -1.9bp
+[^z04nu1]: fact:nfp-2020-04-03/us10y.r1 -4.0bp
+[^z04nu2]: fact:nfp-2020-04-03/us10y.r5 +10.2bp
+[^z04nu3]: fact:nfp-2020-04-03/us10y.r20 +1.5bp
+[^z04tu1]: fact:tankan-2020-04-01/us10y.r1 -6.3bp
+[^z04tu2]: fact:tankan-2020-04-01/us10y.r5 +3.8bp
+[^z04tu3]: fact:tankan-2020-04-01/us10y.r20 -7.1bp
 
 [^a415u1]: fact:retail-2020-04-15/us10y.r1 -11.4bp
 [^a415u2]: fact:retail-2020-04-15/us10y.r5 -18.1bp
@@ -3325,4 +3364,13 @@ tags: []
 [^jp0424u1]: fact:jpcpi-2020-04-24/us10y.r1 -1.7bp
 [^jp0424u2]: fact:jpcpi-2020-04-24/us10y.r5 +0.9bp
 [^jp0424u3]: fact:jpcpi-2020-04-24/us10y.r20 +6.4bp
+[^q0327pu1]: fact:pce-2020-03-27/us10y.r1 -6.2bp
+[^q0327pu2]: fact:pce-2020-03-27/us10y.r5 -18.4bp
+[^q0327pu3]: fact:pce-2020-03-27/us10y.r20 -21.5bp
+[^q0326bu1]: fact:boe-2020-03-26/us10y.r1 -4.7bp
+[^q0326bu2]: fact:boe-2020-03-26/us10y.r5 -22.3bp
+[^q0326bu3]: fact:boe-2020-03-26/us10y.r20 -24.5bp
+[^q0319bu1]: fact:boe-2020-03-19/us10y.r1 -14.7bp
+[^q0319bu2]: fact:boe-2020-03-19/us10y.r5 -40.8bp
+[^q0319bu3]: fact:boe-2020-03-19/us10y.r20 -65.7bp
 <!-- llm:end -->
