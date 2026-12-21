@@ -140,6 +140,7 @@ tags: []
 - 2020-06-10 [FOMC 2020年6月10日（据え置き）](../events/fomc/2020-06-10.md)
 - 2020-04-29 [FOMC 2020年4月29日（据え置き）](../events/fomc/2020-04-29.md)
 - 2020-03-15 [FOMC 2020年3月15日（利下げ）](../events/fomc/2020-03-15.md)
+- 2020-03-03 [FOMC 2020年3月3日（利下げ）](../events/fomc/2020-03-03.md)
 <!-- pup:end aggregates -->
 
 ## 傾向と記録
@@ -357,6 +358,20 @@ tags: []
 [^m03f12]: fact:type-fomc/fomc.all.spx.r1.up_share 44%
 [^m03f13]: fact:type-fomc/fomc.all.spx.r20.mean +1.10%
 [^m03f14]: fact:type-fomc/fomc.all.spx.r20.up_share 65%
+
+#### 2020-03-03 [FOMC 2020年3月3日（利下げ）](../events/fomc/2020-03-03.md)
+- 政策金利を 1.00〜1.25%[^m0303f01] に引き下げた（変更幅 -50bp[^m0303f02]）。1本目は S&P 500 -2.81%[^m0303f03]、日経平均 +0.08%[^m0303f04]、VIX +3.40pt[^m0303f05]。5本目は S&P 500 -11.12%[^m0303f06]、米10年金利 -58.9bp[^m0303f07]。20本目は S&P 500 -15.00%[^m0303f08]、日経平均 -14.31%[^m0303f09]、VIX +23.66pt[^m0303f10]。
+
+[^m0303f01]: fact:fomc-2020-03-03/target_range 1.00〜1.25%
+[^m0303f02]: fact:fomc-2020-03-03/change_bp -50bp
+[^m0303f03]: fact:fomc-2020-03-03/spx.r1 -2.81%
+[^m0303f04]: fact:fomc-2020-03-03/n225.r1 +0.08%
+[^m0303f05]: fact:fomc-2020-03-03/vix.r1 +3.40pt
+[^m0303f06]: fact:fomc-2020-03-03/spx.r5 -11.12%
+[^m0303f07]: fact:fomc-2020-03-03/us10y.r5 -58.9bp
+[^m0303f08]: fact:fomc-2020-03-03/spx.r20 -15.00%
+[^m0303f09]: fact:fomc-2020-03-03/n225.r20 -14.31%
+[^m0303f10]: fact:fomc-2020-03-03/vix.r20 +23.66pt
 [^m03f15]: fact:type-fomc/fomc.decision_cut.spx.r1.mean -1.59%
 [^m03f16]: fact:type-fomc/fomc.decision_cut.spx.r1.up_share 36%
 [^m03f17]: fact:type-fomc/fomc.decision_cut.spx.r5.mean -2.69%
