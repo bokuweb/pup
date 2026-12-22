@@ -141,6 +141,7 @@ tags: []
 - 2020-04-29 [FOMC 2020年4月29日（据え置き）](../events/fomc/2020-04-29.md)
 - 2020-03-15 [FOMC 2020年3月15日（利下げ）](../events/fomc/2020-03-15.md)
 - 2020-03-03 [FOMC 2020年3月3日（利下げ）](../events/fomc/2020-03-03.md)
+- 2020-01-29 [FOMC 2020年1月29日（据え置き）](../events/fomc/2020-01-29.md)
 <!-- pup:end aggregates -->
 
 ## 傾向と記録
@@ -379,6 +380,18 @@ tags: []
 [^m03f19]: fact:type-fomc/fomc.decision_cut.us10y.r1.mean -2.1bp
 [^m03f20]: fact:type-fomc/fomc.decision_cut.us10y.r20.mean -8.6bp
 [^m03f21]: fact:type-fomc/fomc.decision_cut.spx.r1.n 11件
+
+#### 2020-01-29 [FOMC 2020年1月29日（据え置き）](../events/fomc/2020-01-29.md)
+- 政策金利を 1.50〜1.75%[^t0129f01] で据え置いた。1本目は S&P 500 -0.09%[^t0129f02]、日経平均 -1.72%[^t0129f03]、米10年金利 -4.7bp[^t0129f04]。5本目は S&P 500 +0.65%[^t0129f05]。20本目は S&P 500 -4.88%[^t0129f06]、日経平均 -9.57%[^t0129f07]、VIX +11.28pt[^t0129f08]。
+
+[^t0129f01]: fact:fomc-2020-01-29/target_range 1.50〜1.75%
+[^t0129f02]: fact:fomc-2020-01-29/spx.r1 -0.09%
+[^t0129f03]: fact:fomc-2020-01-29/n225.r1 -1.72%
+[^t0129f04]: fact:fomc-2020-01-29/us10y.r1 -4.7bp
+[^t0129f05]: fact:fomc-2020-01-29/spx.r5 +0.65%
+[^t0129f06]: fact:fomc-2020-01-29/spx.r20 -4.88%
+[^t0129f07]: fact:fomc-2020-01-29/n225.r20 -9.57%
+[^t0129f08]: fact:fomc-2020-01-29/vix.r20 +11.28pt
 
 [^e0610f01]: fact:fomc-2020-06-10/target_range 0.00〜0.25%
 [^e0610f02]: fact:fomc-2020-06-10/spx.r1 -0.53%

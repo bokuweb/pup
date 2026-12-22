@@ -139,6 +139,7 @@ tags: []
 - 2020-06-04 [ECB 理事会 2020年6月4日（据え置き）](../events/ecb/2020-06-04.md)
 - 2020-04-30 [ECB 理事会 2020年4月30日（据え置き）](../events/ecb/2020-04-30.md)
 - 2020-03-12 [ECB 理事会 2020年3月12日（据え置き）](../events/ecb/2020-03-12.md)
+- 2020-01-23 [ECB 理事会 2020年1月23日（据え置き）](../events/ecb/2020-01-23.md)
 <!-- pup:end aggregates -->
 
 ## 傾向と記録
@@ -345,6 +346,20 @@ tags: []
 [^m03e18]: fact:type-ecb/ecb.vix_high.spx.r20.up_share 85%
 [^m03e19]: fact:type-ecb/ecb.vix_high.vix.r20.mean -7.19pt
 [^m03e20]: fact:type-ecb/ecb.vix_high.spx.r1.n 13件
+
+#### 2020-01-23 [ECB 理事会 2020年1月23日（据え置き）](../events/ecb/2020-01-23.md)
+- 預金ファシリティ金利を据え置き、-0.50%[^t0123e01] とした（直前の VIX は 12.91[^t0123e02]）。1本目は S&P 500 が +0.11%[^t0123e03]、Euro Stoxx 50 が -0.87%[^t0123e04]、米10年金利が -2.9bp[^t0123e05]。5本目は S&P 500 が -1.46%[^t0123e06]、VIX が +3.48pt[^t0123e07]。20本目は S&P 500 が +1.55%[^t0123e08]、Euro Stoxx 50 が +2.53%[^t0123e09]、米10年金利が -24.4bp[^t0123e10]。
+
+[^t0123e01]: fact:ecb-2020-01-23/deposit_rate -0.50%
+[^t0123e02]: fact:ecb-2020-01-23/vix.pre_level 12.91
+[^t0123e03]: fact:ecb-2020-01-23/spx.r1 +0.11%
+[^t0123e04]: fact:ecb-2020-01-23/sx5e.r1 -0.87%
+[^t0123e05]: fact:ecb-2020-01-23/us10y.r1 -2.9bp
+[^t0123e06]: fact:ecb-2020-01-23/spx.r5 -1.46%
+[^t0123e07]: fact:ecb-2020-01-23/vix.r5 +3.48pt
+[^t0123e08]: fact:ecb-2020-01-23/spx.r20 +1.55%
+[^t0123e09]: fact:ecb-2020-01-23/sx5e.r20 +2.53%
+[^t0123e10]: fact:ecb-2020-01-23/us10y.r20 -24.4bp
 
 [^ec200716a01]: fact:ecb-2020-07-16/deposit_rate -0.50%
 [^ec200716a02]: fact:ecb-2020-07-16/spx.r1 -0.34%
